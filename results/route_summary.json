@@ -1,0 +1,19 @@
+{
+  "target": "Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+  "is_solved": "True",
+  "number_of_routes": "102",
+  "number_of_solved_routes": "86",
+  "number_of_steps": "2",
+  "search_time": 8.565598964691162,
+  "rendered_routes": [
+    "figures\\route_000.png",
+    "figures\\route_001.png",
+    "figures\\route_002.png",
+    "figures\\route_003.png",
+    "figures\\route_004.png"
+  ],
+  "top_route_reaction_smiles": [
+    "[c:1](:[NH:2])(:[NH:3])[N:4][cH3:5]>>Cl[c:1](:[NH:2]):[NH:3].[N:4][cH3:5]",
+    "[C:1](=[O:2])([c:3]1[cH:4][cH:5][c:6]([CH2:7][NH2:8])[cH:9][cH:10]1)[N:11][cH3:12]>>CO[C:1](=[O:2])[c:3]1[cH:4][cH:5][c:6]([CH2:7][NH2:8])[cH:9][cH:10]1.[N:11][cH3:12]"
+  ]
+}

@@ -1,0 +1,11 @@
+expansion:
+  uspto:
+    - C:\Users\DS\유기합성학\AI 신약 유기합성 기말 프로젝트\uspto_model.onnx
+    - C:\Users\DS\유기합성학\AI 신약 유기합성 기말 프로젝트\uspto_templates.csv.gz
+  ringbreaker:
+    - C:\Users\DS\유기합성학\AI 신약 유기합성 기말 프로젝트\uspto_ringbreaker_model.onnx
+    - C:\Users\DS\유기합성학\AI 신약 유기합성 기말 프로젝트\uspto_ringbreaker_templates.csv.gz
+filter:
+  uspto: C:\Users\DS\유기합성학\AI 신약 유기합성 기말 프로젝트\uspto_filter_model.onnx
+stock:
+  zinc: C:\Users\DS\유기합성학\AI 신약 유기합성 기말 프로젝트\zinc_stock.hdf5

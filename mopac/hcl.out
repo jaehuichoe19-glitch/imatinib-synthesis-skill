@@ -1,0 +1,221 @@
+ *******************************************************************************
+ **                                                                           **
+ **                              MOPAC v23.2.5                                **
+ **                                                                           **
+ *******************************************************************************
+ ** MOPAC's Digital Object Identifier: https://doi.org/10.5281/zenodo.6511958 **
+ **                                                                           **
+ ** Please cite the open-source release paper for use of this MOPAC version:  **
+ ** J. E. Moussa and J. J. P. Stewart (2026)                                  **
+ ** MOPAC: An open-source semiempirical molecular orbital program             **
+ ** J. Open Source Softw., 11(119), 8025, https://doi.org/10.21105/joss.08025 **
+ *******************************************************************************
+
+                              PM7 CALCULATION RESULTS
+
+ *******************************************************************************
+ *  CALCULATION DONE: (MAX THREADS = 28)             Thu Nov 26 19:11:17 2026  *
+ *  PM7        - The PM7 Hamiltonian to be used
+ *  PRECISE    - TIGHTER CRITERIA TO BE USED
+ *  EF         - USE EF ROUTINE FOR MINIMUM SEARCH
+ *  T=         - A TIME OF 172800.0 SECONDS REQUESTED
+ *  DUMP=N     - RESTART FILE WRITTEN EVERY 7200.0 SECONDS REQUESTED
+ *  GNORM      - EXIT WHEN GRADIENT NORM DROPS BELOW 0.010
+ *  VECTORS    - FINAL EIGENVECTORS TO BE PRINTED
+ *  MULLIK     - THE MULLIKEN ANALYSIS TO BE PERFORMED
+ *******************************************************************************
+PM7 PRECISE EF GNORM=0.01 MULLIK VECTORS
+ hcl
+
+   ATOM   CHEMICAL          X               Y               Z
+  NUMBER   SYMBOL      (ANGSTROMS)     (ANGSTROMS)     (ANGSTROMS)
+
+     1      Cl          0.68283400  *   0.00000000  *   0.00000000  *
+     2       H         -0.68283400  *   0.00000000  *   0.00000000  *
+
+
+
+          CARTESIAN COORDINATES 
+
+    NO.       ATOM           X           Y           Z
+
+     1        Cl          0.6828      0.0000      0.0000
+     2         H         -0.6828      0.0000      0.0000
+
+ General Reference for PM7:
+ "Optimization of Parameters for Semiempirical Methods VI: More Modifications to the 
+ NDDO Approximations and Re-optimization of Parameters", J. J. P. Stewart, J. Mol. Mod., 1:32, 19 (2013)
+ https://link.springer.com/article/10.1007/s00894-012-1667-x
+
+           Empirical Formula: H Cl  =     2 atoms
+
+
+
+      MOLECULAR POINT GROUP   :   C*v 
+
+
+      RHF CALCULATION, NO. OF DOUBLY OCCUPIED LEVELS = 4
+
+
+          Geometry optimization using EF
+
+          DIAGONAL MATRIX USED AS START HESSIAN
+
+ CYCLE:     1 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:    76.376 HEAT: -17.80815
+ CYCLE:     2 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:    15.767 HEAT: -20.40216
+ CYCLE:     3 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     3.233 HEAT: -20.48244
+ CYCLE:     4 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     0.104 HEAT: -20.48616
+ CYCLE:     5 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     0.001 HEAT: -20.48616
+
+     GRADIENT =  0.00104 IS LESS THAN CUTOFF =  0.01000
+
+
+
+ -------------------------------------------------------------------------------
+ PM7 PRECISE EF GNORM=0.01 MULLIK VECTORS
+ hcl
+
+
+
+     GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF).     
+     SCF FIELD WAS ACHIEVED                                   
+
+
+                              PM7 CALCULATION
+                                                       MOPAC v23.2.5 Windows
+                                                       Thu Nov 26 19:11:17 2026
+
+
+
+
+          FINAL HEAT OF FORMATION =        -20.48616 KCAL/MOL =     -85.71410 KJ/MOL
+
+
+          COSMO AREA              =         54.50 SQUARE ANGSTROMS
+          COSMO VOLUME            =         37.55 CUBIC ANGSTROMS
+
+          GRADIENT NORM           =          0.00104          =       0.00074 PER ATOM
+          IONIZATION POTENTIAL    =         11.726795 EV
+          HOMO LUMO ENERGIES (EV) =        -11.727  2.069
+          NO. OF FILLED LEVELS    =          4
+          MOLECULAR WEIGHT        =         36.4609         POINT GROUP:  C*v 
+
+          MOLECULAR DIMENSIONS (Angstroms)
+
+            Atom       Atom       Distance
+            H     2   Cl     1     1.27289
+            H     2   Cl     1     0.00000
+           Cl     1    H     2     0.00000
+
+
+          SCF CALCULATIONS        =          6
+
+          WALL-CLOCK TIME         =      0.023 SECONDS
+          COMPUTATION TIME        =      0.031 SECONDS
+
+
+
+
+   ATOM   CHEMICAL          X               Y               Z
+  NUMBER   SYMBOL      (ANGSTROMS)     (ANGSTROMS)     (ANGSTROMS)
+
+     1      Cl          0.63644422  *  -0.00000000  *  -0.00000000  *
+     2       H         -0.63644422  *  -0.00000000  *  -0.00000000  *
+
+                             CARTESIAN COORDINATES
+
+   1   Cl        0.636444223    -0.000000000    -0.000000000
+   2    H       -0.636444222    -0.000000000    -0.000000000
+
+
+           Empirical Formula: H Cl  =     2 atoms
+
+
+
+      MOLECULAR POINT GROUP   :   C*v 
+
+
+                EIGENVECTORS  
+
+
+   Root No.       1         2         3         4         5         6         7         8
+
+                 1 sig     2 sig     1 pi      1 pi      3 sig     4 sig     2 pi      2 pi  
+
+               -26.385   -15.371   -11.727   -11.727     2.069    69.429    69.670    69.670
+  
+  S  Cl    1    0.9454    0.3102    0.0000    0.0000   -0.1003    0.0001    0.0000    0.0000
+  Px Cl    1   -0.1854    0.7646   -0.0000   -0.0000    0.6172    0.0055   -0.0000    0.0000
+  Py Cl    1   -0.0000   -0.0000    1.0000   -0.0003    0.0000   -0.0000    0.0000    0.0053
+  Pz Cl    1   -0.0000   -0.0000    0.0003    1.0000    0.0000    0.0000    0.0053   -0.0000
+  x2 Cl    1    0.0073   -0.0174   -0.0000   -0.0000    0.0160    0.8657   -0.0000    0.0000
+  xz Cl    1   -0.0000   -0.0000   -0.0000   -0.0053    0.0000    0.0000    1.0000   -0.0000
+  z2 Cl    1   -0.0042    0.0100   -0.0000   -0.0000   -0.0092   -0.4998   -0.0000   -0.0000
+  yz Cl    1   -0.0000   -0.0000   -0.0000    0.0000   -0.0000   -0.0000   -0.0000   -0.0000
+  xy Cl    1   -0.0000    0.0000   -0.0053    0.0000    0.0000   -0.0000    0.0000    1.0000
+  S   H    2    0.2680   -0.5646   -0.0000   -0.0000    0.7802   -0.0280    0.0000   -0.0000
+
+
+   Root No.       9        10
+
+                 1 del     1 del 
+
+                70.527    70.527
+  
+  S  Cl    1    0.0000   -0.0000
+  Px Cl    1   -0.0000    0.0000
+  Py Cl    1    0.0000   -0.0000
+  Pz Cl    1    0.0000    0.0000
+  x2 Cl    1    0.5000   -0.0000
+  xz Cl    1    0.0000    0.0000
+  z2 Cl    1    0.8660   -0.0000
+  yz Cl    1    0.0000    1.0000
+  xy Cl    1    0.0000    0.0000
+  S   H    2    0.0000   -0.0000
+
+
+              NET ATOMIC CHARGES AND DIPOLE CONTRIBUTIONS
+
+  ATOM NO.   TYPE          CHARGE      No. of ELECS.   s-Pop       p-Pop       d-Pop       
+    1         Cl          -0.218868        7.2189     1.97988     5.23793     0.00106
+    2          H           0.218868        0.7811     0.78113
+ DIPOLE           X         Y         Z       TOTAL
+ POINT-CHG.    -1.338     0.000    -0.000     1.338
+ HYBRID        -0.409    -0.000    -0.000     0.409
+ SUM           -1.747    -0.000    -0.000     1.747
+
+
+          ATOMIC ORBITAL ELECTRON POPULATIONS
+
+     Atom    s        px        py        pz      x^2-y^2     xz        z^2       yz        xy
+    1 Cl   1.97988   1.23804   1.99994   1.99994   0.00071   0.00006   0.00024   0.00000   0.00006
+    2  H   0.78113
+
+           MULLIKEN POPULATION ANALYSIS
+
+
+
+        MULLIKEN POPULATIONS AND CHARGES
+
+      NO.  ATOM   POPULATION      CHARGE
+        1   Cl     7.265196     -0.265196
+        2    H     0.734804      0.265196
+
+
+          Chemical-Potential Equalization
+
+          Energy                    =                  NaN   kcal/mol
+          Pot(1)                    =                  NaN   eV
+          Dipole correction(1)      =                  NaN   au
+
+ **********************
+ *                    *
+ * JOB ENDED NORMALLY *
+ *                    *
+ **********************
+
+
+
+ TOTAL JOB TIME:             0.02 SECONDS
+
+ == MOPAC DONE ==

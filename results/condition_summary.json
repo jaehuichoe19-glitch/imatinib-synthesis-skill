@@ -1,0 +1,14 @@
+{
+  "status": "failed",
+  "target": "Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+  "input_reaction_smiles_file": "results/imatinib_top_reactions.txt",
+  "reaction_smiles": [
+    "[c:1](:[NH:2])(:[NH:3])[N:4][cH3:5]>>Cl[c:1](:[NH:2]):[NH:3].[N:4][cH3:5]",
+    "[C:1](=[O:2])([c:3]1[cH:4][cH:5][c:6]([CH2:7][NH2:8])[cH:9][cH:10]1)[N:11][cH3:12]>>CO[C:1](=[O:2])[c:3]1[cH:4][cH:5][c:6]([CH2:7][NH2:8])[cH:9][cH:10]1.[N:11][cH3:12]"
+  ],
+  "error": "FileNotFoundError: [Errno 2] No such file or directory: 'dataset/source_dataset/USPTO_condition_final\\USPTO_condition_alldata_idx.pkl'",
+  "missing_requirements": [
+    "Parrot/dataset/source_dataset/USPTO_condition_final/USPTO_condition_alldata_idx.pkl",
+    "Parrot/outputs/Parrot_train_in_USPTO_Condition_enhance"
+  ]
+}

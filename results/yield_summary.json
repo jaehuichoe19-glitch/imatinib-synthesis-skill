@@ -1,0 +1,29 @@
+{
+  "method": "DRFP",
+  "model_available": false,
+  "model_files_found": [],
+  "results": [
+    {
+      "reaction_smiles": "[c:1](:[NH:2])(:[NH:3])[N:4][cH3:5]>>Cl[c:1](:[NH:2]):[NH:3].[N:4][cH3:5]",
+      "fingerprint_generated": true,
+      "fingerprint_length": 2048,
+      "yield_prediction": null,
+      "yield_prediction_available": false
+    },
+    {
+      "reaction_smiles": "[C:1](=[O:2])([c:3]1[cH:4][cH:5][c:6]([CH2:7][NH2:8])[cH:9][cH:10]1)[N:11][cH3:12]>>CO[C:1](=[O:2])[c:3]1[cH:4][cH:5][c:6]([CH2:7][NH2:8])[cH:9][cH:10]1.[N:11][cH3:12]",
+      "fingerprint_generated": true,
+      "fingerprint_length": 2048,
+      "yield_prediction": null,
+      "yield_prediction_available": false
+    }
+  ],
+  "model_limitations": "DRFP/rxn_yields는 Buchwald-Hartwig/Suzuki coupling HTE 데이터로 학습되어, 임의 반응에 대한 예측은 도메인 밖(out-of-domain)일 수 있음",
+  "rxn_yields_attempt": {
+    "environment": "rxn-yields-py310",
+    "prediction_executed": false,
+    "reason": "rxn_yields import failed because pandas is not installed; no trained checkpoint or inference script was bundled.",
+    "error": "ModuleNotFoundError: No module named 'pandas'",
+    "readme_execution_summary": "README documents installation and training scripts, but no standalone prediction command or bundled trained model checkpoint."
+  }
+}
