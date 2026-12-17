@@ -3,7 +3,7 @@ name: "synthex-solar-report"
 description: "Given a molecule, predict synthesis routes (AiZynthFinder, SynthEx with Solar Pro 4), reaction conditions (ASKCOS context_recommender, Parrot) and yields (rxn_yields, DRFP), integrate the model outputs, and write a provenance-aware Korean report (Word .docx, max 20 pages) with structure images. Verified reference run: imatinib. Use when the user provides a molecule and asks for synthesis route, conditions, yield, or a synthesis report."
 ---
 
-# AI 신약 합성 경로·조건·산출율 예측 및 보고서 스킬 (v21, 이마티닙 기준)
+# AI 신약 합성 경로·조건·산출율 예측 및 보고서 스킬 (v22, 이마티닙 기준)
 
 ## 목적
 
@@ -724,6 +724,14 @@ pdfinfo report.pdf | Select-String Pages
 - 모델이나 소스를 임의로 바꾸지 않고, 이전 실행 기록을 덮어쓰거나 삭제하지 않는다.
 - API 키나 인증 정보를 보고서와 로그에 남기지 않는다.
 - 안전성 평가 없이 실제 실험을 지시하거나 실험 수행을 암시하지 않는다.
+
+## 그림 파일을 열지 않는다 (모델 호환성)
+
+그림이 제대로 만들어졌는지 확인할 때 **PNG 파일 자체를 읽기 도구로 열지 않는다.** 파일 이름, 크기(바이트), 존재 여부, 그리고 생성 스크립트의 출력만으로 판단한다. 가로·세로 픽셀이 필요하면 파이썬으로 읽어 숫자만 출력한다.
+
+이미지 입력을 지원하지 않는 모델이 있다. 그런 모델에서 그림 파일을 열려고 하면 `Image input is not allowed for this model` 오류로 세션이 즉시 중단되고 보고서가 한 줄도 생성되지 않는다. 실측 기록: Solar Mini 4.5(solar-mini-4-5)로 실행했을 때 `figures/ds_diamine_cpk.png`를 열려다 22초 만에 종료되었다.
+
+그림의 내용이 맞는지는 사람이 확인할 몫이다. 이 스킬은 그림이 **생성되었고 보고서에 삽입되었는지**까지만 확인한다.
 
 ## 변환 후 필수 점검 (실측 결함 기반)
 

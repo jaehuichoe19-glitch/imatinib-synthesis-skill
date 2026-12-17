@@ -240,7 +240,7 @@ rxn_yields 저장소를 확인하였으나, 사전학습 모델이 포함되어 
 
 **그림 6. 유사도 분포 (학습 데이터 분포 + 대상 반응 위치)**
 
-![그림 6. 유사도 분포 (figures/similarity.png)](figures/similarity.png){width=8.5cm}
+![그림 6. 유사도 분포 (figures/similarity.png)](figures/similarity.png){width=7.5cm}
 
 이마티닙 반응의 최대 Tanimoto 유사도(0.066~0.082)는 학습 데이터 내부 분포(평균 0.926, 최소 0.864)의 왼쪽 끝 바깥에 위치한다. 이 그래프는 이마티닙 반응이 모델이 학습한 반응들과 너무 달라서, 모델이 신뢰할 수 있는 범위(적용 범위) 밖이라고 판정하는 시각적 근거이다. 즉, 모델이 학습한 Buchwald–Hartwig 반응과 이마티닙의 아마이드·SNAr 반응은 지문 수준에서 거의 겹치지 않는다.
 
@@ -421,11 +421,11 @@ Discovery Studio 한계: 측정은 MOPAC이 최적화한 단일 기체상 구조
 
 **그림 7. 3차원 입체 장애 — 메틸기가 오르토 아민을 가림**
 
-![그림 7. 3차원 입체 장애 — 메틸기가 오르토 아민을 가림 (figures/ds_diamine_cpk.png)](figures/ds_diamine_cpk.png){width=7.5cm}
+![그림 7. 3차원 입체 장애 — 메틸기가 오르토 아민을 가림 (figures/ds_diamine_cpk.png)](figures/ds_diamine_cpk.png){width=6.5cm}
 
 **그림 8. 3차원 구조 — 세 거리(5.692, 2.899, 2.361 Å) 표시**
 
-![그림 8. 3차원 구조 — 세 거리 표시 (figures/ds_diamine_distances.png)](figures/ds_diamine_distances.png){width=7cm}
+![그림 8. 3차원 구조 — 세 거리 표시 (figures/ds_diamine_distances.png)](figures/ds_diamine_distances.png){width=6cm}
 
 ### 8.4 세 분석의 종합
 
@@ -439,7 +439,7 @@ Discovery Studio 한계: 측정은 MOPAC이 최적화한 단일 기체상 구조
 
 ## 9. 사용 모델·재현 정보
 
-보고서 작성에 사용한 스킬 버전은 v16이다(`SKILL.md` 제목 줄 "AI 신약 합성 경로·조건·산출율 예측 및 보고서 스킬 (v16, 이마티닙 기준)"에서 확인). 내부 추론 모델(SynthEx)은 Solar Pro 4(solar-pro4)이며, 보고서를 작성한 바깥 모델도 Solar Pro 4이다.
+본 보고서는 스킬 v16으로 처음 생성한 뒤 v20·v21로 다듬어 완성하였다. 내부 추론 모델(SynthEx)과 보고서를 작성한 바깥 모델 모두 Solar Pro 4(solar-pro4)이다. 제출 저장소의 스킬은 v22이며, v21 대비 변경은 그림 파일을 읽기 도구로 직접 열지 않도록 한 것 하나뿐이어서 본문에는 영향이 없다. 이미지 입력을 지원하지 않는 모델(실측: Solar Mini 4.5)에서 재현이 중단되지 않게 하기 위한 조치이다.
 
 ### 9.1 입력 1차 자료(문헌)
 
