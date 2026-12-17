@@ -17,7 +17,8 @@
 | `scripts/` | 경로 추출, 수율 학습, 적용범위 판정, 반응식 그림 생성 스크립트 |
 | `results/` | 경로·조건·산출율 예측 결과와 판정 기록 |
 | `figures/` | 구조식, 경로, 반응식, 유사도 분포, 3차원 구조 그림 |
-| `report/` | 최종 보고서(`report.docx`), 마크다운 원본, 변환용 서식 파일 |
+| `report/` | 최종 보고서 `report.docx` (19쪽) |
+| `report_source/` | 보고서 마크다운 원본과 변환용 서식 파일 (재현용) |
 | `mopac/` | MOPAC 양자 계산 입력과 출력 |
 | `config.yml` | AiZynthFinder 설정 (경로·모델 자산 위치) |
 
