@@ -3,7 +3,7 @@ name: "synthex-solar-report"
 description: "Given a molecule, predict synthesis routes (AiZynthFinder, SynthEx with Solar Pro 4), reaction conditions (ASKCOS context_recommender, Parrot) and yields (rxn_yields, DRFP), integrate the model outputs, and write a provenance-aware Korean report (Word .docx, max 20 pages) with structure images. Verified reference run: imatinib. Use when the user provides a molecule and asks for synthesis route, conditions, yield, or a synthesis report."
 ---
 
-# AI 신약 합성 경로·조건·산출율 예측 및 보고서 스킬 (v22, 이마티닙 기준)
+# AI 신약 합성 경로·조건·산출율 예측 및 보고서 스킬 (v23, 이마티닙 기준)
 
 ## 목적
 
@@ -737,7 +737,8 @@ pdfinfo report.pdf | Select-String Pages
 
 보고서 파일을 만든 뒤 아래를 순서대로 확인하고, 어긋나면 고친 다음 다시 변환한다. 모두 다른 하네스 실행에서 실제로 발생한 결함이다.
 
-0. **본문에 각주 문법을 그대로 쓰지 않는다.** 각주 번호를 이야기할 때는 `17번 각주`처럼 풀어서 쓴다. 대괄호-캐럿 형태를 본문에 적으면 마크다운이 진짜 각주 참조로 해석해 정의 없는 참조가 생긴다. 실측 기록: 근거 JSON에 적힌 각주 문법이 보고서 본문으로 옮겨져 정의 없는 참조 2개가 만들어졌다.
+0. **각주 번호를 "이야기할 때"만 글자로 풀어 쓴다.** 이 항목은 각주를 달지 말라는 뜻이 **아니다.** 어려운 용어에는 반드시 각주를 달며, 다는 방법은 위 "용어 및 말투" 절대로 마크다운 각주 문법을 쓴다. 다만 **각주 자체가 아니라 각주 번호를 가리켜 설명하는 문장**에서는 대괄호-캐럿 형태를 쓰지 말고 `17번 각주`처럼 글자로 적는다. 그 형태를 설명문에 적으면 마크다운이 진짜 참조로 해석해 정의 없는 참조가 생긴다. 실측 기록: 근거 JSON에 적힌 각주 문법이 보고서 본문으로 옮겨져 정의 없는 참조 2개가 만들어졌다. 반대로 이 항목을 "각주를 쓰지 말라"로 잘못 읽어 각주 20개가 전부 사라진 실행도 있었다. 각주 수가 0이면 잘못 읽은 것이다.
+
 1. **각주 정의와 참조 대조.** 본문의 모든 `[^n]` 참조에 대응하는 `[^n]:` 정의가 있는지 센다. 정의 없는 참조가 하나라도 있으면 보고서를 제출할 수 없다. 실측 기록: 참조 12종 중 3종(17, 18, 24)에 정의가 없었다. 파이썬으로 두 집합을 비교해 확인한다.
 2. **각주 내용이 그 자리에 맞는지 확인.** 번호가 존재한다고 끝이 아니다. 각주가 설명하는 내용이 본문의 그 문장과 상관있는지 본다. 실측 기록: 화합물 이름의 출처를 가리키는 자리에 HTE 용어 설명 각주가 붙어 있었다.
 3. **md와 docx의 동기화.** `report.md`를 고쳤으면 반드시 `report.docx`를 다시 변환한다. 변환 후 두 파일의 수정 시각을 비교해 docx가 더 나중인지 확인한다. 실측 기록: docx를 만든 뒤 md를 7분 더 고치고 재변환하지 않아 두 파일이 어긋났다.
